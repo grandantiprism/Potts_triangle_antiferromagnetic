@@ -5,6 +5,49 @@
 	<key>logFormatVersion</key>
 	<integer>11</integer>
 	<key>logs</key>
-	<dict/>
+	<dict>
+		<key>D3B4899A-5151-4710-9491-BB6E4EA8FB67</key>
+		<dict>
+			<key>className</key>
+			<string>IDEActivityLogSection</string>
+			<key>documentTypeString</key>
+			<string>&lt;nil&gt;</string>
+			<key>domainType</key>
+			<string>Xcode.IDEActivityLogDomainType.BuildLog</string>
+			<key>fileName</key>
+			<string>D3B4899A-5151-4710-9491-BB6E4EA8FB67.xcactivitylog</string>
+			<key>hasPrimaryLog</key>
+			<true/>
+			<key>primaryObservable</key>
+			<dict>
+				<key>highLevelStatus</key>
+				<string>W</string>
+				<key>totalNumberOfAnalyzerIssues</key>
+				<integer>0</integer>
+				<key>totalNumberOfErrors</key>
+				<integer>0</integer>
+				<key>totalNumberOfTestFailures</key>
+				<integer>0</integer>
+				<key>totalNumberOfWarnings</key>
+				<integer>1</integer>
+			</dict>
+			<key>schemeIdentifier-containerName</key>
+			<string>Potts_triangle_antiferromagnetic project</string>
+			<key>schemeIdentifier-schemeName</key>
+			<string>Potts_triangle_antiferromagnetic</string>
+			<key>schemeIdentifier-sharedScheme</key>
+			<integer>1</integer>
+			<key>signature</key>
+			<string>Build Potts_triangle_antiferromagnetic</string>
+			<key>timeStartedRecording</key>
+			<real>800150451.40029705</real>
+			<key>timeStoppedRecording</key>
+			<real>800150455.09167695</real>
+			<key>title</key>
+			<string>Build Potts_triangle_antiferromagnetic</string>
+			<key>uniqueIdentifier</key>
+			<string>D3B4899A-5151-4710-9491-BB6E4EA8FB67</string>
+		</dict>
+	</dict>
 </dict>
 </plist>

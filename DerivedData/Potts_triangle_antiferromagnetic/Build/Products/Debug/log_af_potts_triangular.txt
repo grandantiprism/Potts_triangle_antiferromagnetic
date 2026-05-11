@@ -1,0 +1,8 @@
+--- AF Triangular Potts Simulation Log ---
+Date: Mon May 11 09:01:19 2026
+Lattice: Triangular, Q: 3, L: 24 (Sublattices verified)
+Algorithm: Wang-Swendsen-Kotecký (WSK) single-cluster
+MCS: 10000, Beta: 1.59 to 1.6
+Elapsed time: 19.57 s
+---------------------------------------
+
